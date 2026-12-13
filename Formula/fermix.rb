@@ -14,7 +14,7 @@
 class Fermix < Formula
   desc "Elixir-native multi-agent AI platform"
   homepage "https://github.com/tezra-io/fermix"
-  version "0.22.0"
+  version "0.22.1"
   license "MIT"
 
   # The daemon shells out to cosign to verify every plugin's signature before
@@ -26,25 +26,25 @@ class Fermix < Formula
   # apps/fermix_core/lib/fermix/cli/upgrade/manifest.ex.
   on_macos do
     on_arm do
-      url "https://github.com/tezra-io/fermix/releases/download/v0.22.0/fermix_macos_aarch64"
-      sha256 "6c4586c10bd7808adcd03f46abfb6d3ee185a6148ee83928e2b9828c59e7398e"
+      url "https://github.com/tezra-io/fermix/releases/download/v0.22.1/fermix_macos_aarch64"
+      sha256 "3420114631bb9e256e8f926c074c09d9e5c7f01b749b5a1c8605c07a080db9e9"
     end
 
     on_intel do
-      url "https://github.com/tezra-io/fermix/releases/download/v0.22.0/fermix_macos_x86_64"
-      sha256 "a4c1e607f292caeafacec38aa3d103ad014e39b7580e50a3cd7c24b0e764aed1"
+      url "https://github.com/tezra-io/fermix/releases/download/v0.22.1/fermix_macos_x86_64"
+      sha256 "9aa0f14fb4e14ce8369b164266e1be4441a668eae06ec734447dea39966a62cf"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/tezra-io/fermix/releases/download/v0.22.0/fermix_linux_aarch64"
-      sha256 "6c71f973cee83e43d6d7e4cdecf46da425ee212ec63ba36211d53ae1032440d7"
+      url "https://github.com/tezra-io/fermix/releases/download/v0.22.1/fermix_linux_aarch64"
+      sha256 "f89ba78973521f05988ed5c8eb995e618c339ca2b9b653e1fa3ab0dfecc512da"
     end
 
     on_intel do
-      url "https://github.com/tezra-io/fermix/releases/download/v0.22.0/fermix_linux_x86_64"
-      sha256 "d81a145949bff309da1031642feb967f4322e8f228438319c1132aff805d38aa"
+      url "https://github.com/tezra-io/fermix/releases/download/v0.22.1/fermix_linux_x86_64"
+      sha256 "e1a49176246cf272f1f988b4a35699cb2899ff95c41ef61c47f75cc9a3e90f00"
     end
   end
 
