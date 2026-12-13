@@ -1,6 +1,6 @@
 cask "fermix" do
-  version "0.10.0"
-  sha256 "a75dbec01d57c4ce64d5a0f0d731e988c70be16660418e85ea14e43de51134dd"
+  version "0.11.1"
+  sha256 "2b4d1b7343adccd9d4c4374f6ec1a08511238616a4a883d961a2b24344241c14"
 
   url "https://download.fermix.ai/macos/v#{version}/Fermix-#{version}.dmg"
   name "Fermix"
